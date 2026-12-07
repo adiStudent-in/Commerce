@@ -26,7 +26,7 @@ const SUBJECTS = [
   { key: 'bst', name: 'Business Studies', short: 'BST', icon: 'bst', desc: 'NCERT · 10 chapters · notes + quick revision' },
   { key: 'eco', name: 'Micro-Economics', short: 'ECO', icon: 'eco', desc: 'Introductory micro · 11 complete notes' },
   { key: 'stats', name: 'Statistics', short: 'STAT', icon: 'stats', desc: 'Statistics for Economics · 6 chapters' },
-  { key: 'retail', name: 'Retail', short: 'RET', icon: 'retail', desc: 'Vocational · 5 units · 20 sessions' },
+  { key: 'retail', name: 'Retail', short: 'RET', icon: 'retail', desc: 'Vocational · 10 units · 61 sessions' },
   { key: 'english', name: 'English', short: 'ENG', icon: 'english', desc: 'Hornbill · Snapshots · 5 poems' },
   { key: 'maths', name: 'Mathematics', short: 'MATH', icon: 'maths', desc: 'Chapters 7–9 · master notes + easy revision' }
 ];
@@ -78,6 +78,11 @@ const DATA = [
   { key: 'retail', group: 'Retail', num: '3', title: 'Mechanism for Customers to Choose Right Products', meta: '4 sessions · selling methods · closing a sale', file: 'Retail/Unit-3-Mechanism-for-Customers-to-Choose-Right-Products.html' },
   { key: 'retail', group: 'Retail', num: '4', title: 'Specialist Support to Customers', meta: '4 sessions · personalisation · post-sales support', file: 'Retail/Unit-4-Specialist-Support-to-Customers.html' },
   { key: 'retail', group: 'Retail', num: '5', title: 'Health and Safety Management', meta: '4 sessions · risks · emergencies · reporting', file: 'Retail/Unit-5-Health-and-Safety-Management.html' },
+  { key: 'retail', group: 'Retail', num: 'E1', title: 'Employability · Communication Skills', meta: '14 sessions · 7 Cs · letters, emails & assertiveness', file: 'Retail/Employability-Unit-1-Communication-Skills.html' },
+  { key: 'retail', group: 'Retail', num: 'E2', title: 'Employability · Self-management Skills', meta: '8 sessions · strengths, grooming, goals & time', file: 'Retail/Employability-Unit-2-Self-management-Skills.html' },
+  { key: 'retail', group: 'Retail', num: 'E3', title: 'Employability · ICT Skills', meta: '8 sessions · word processing, tables & printing', file: 'Retail/Employability-Unit-3-ICT-Skills.html' },
+  { key: 'retail', group: 'Retail', num: 'E4', title: 'Employability · Entrepreneurship Skills', meta: '7 sessions · business ideas, market survey & plan', file: 'Retail/Employability-Unit-4-Entrepreneurship-Skills.html' },
+  { key: 'retail', group: 'Retail', num: 'E5', title: 'Employability · Green Skills', meta: '4 sessions · green economy, NAPCC & green retail', file: 'Retail/Employability-Unit-5-Green-Skills.html' },
 
   { key: 'english', group: 'English · Hornbill', num: '1', title: 'The Portrait of a Lady', meta: 'Khushwant Singh · summary, character sketch, 12 exam Q&A', file: 'English/Chapter-1-The-Portrait-of-a-Lady.html' },
   { key: 'english', group: 'English · Hornbill', num: '2', title: "We're Not Afraid to Die… if We Can All Be Together", meta: 'Gordon Cook & Alan East · true sea adventure', file: 'English/Chapter-2-Were-Not-Afraid-to-Die.html' },

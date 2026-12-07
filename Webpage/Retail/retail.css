@@ -113,6 +113,20 @@ code {
   border: 1px solid var(--r-line);
 }
 
+pre.ascii-diagram {
+  margin: 18px 0;
+  padding: 13px 15px;
+  overflow-x: auto;
+  border: 1px solid var(--r-line);
+  border-radius: 11px;
+  background: var(--r-bg-deep);
+  color: var(--r-ink-soft);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 12.5px;
+  line-height: 1.55;
+  tab-size: 2;
+}
+
 a:focus-visible,
 button:focus-visible,
 summary:focus-visible,
@@ -762,6 +776,17 @@ td strong { color: var(--r-ink); font-weight: 600; }
   line-height: 1.55;
   color: var(--r-ink);
 }
+
+.check-list {
+  margin: 0 0 14px;
+  padding-left: 19px;
+  color: var(--r-ink-soft);
+  font-size: 13.5px;
+  line-height: 1.62;
+}
+.check-list li { margin-bottom: 5px; }
+.check-list li:last-child { margin-bottom: 0; }
+.check-list li::marker { color: var(--r-amber); font-weight: 600; }
 
 .checklist summary {
   display: inline-flex;
