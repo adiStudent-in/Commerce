@@ -2,7 +2,7 @@
 /* Study OS - Class 11 Commerce PWA   */
 /* Version 1.1                        */
 
-var CACHE_NAME = 'study-os-v5';
+var CACHE_NAME = 'study-os-v7';
 var ASSETS_TO_CACHE = [
   './',
   './index.html',
